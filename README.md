@@ -96,17 +96,27 @@ Python • Pandas • Plotly • Streamlit
 
 ---
 
-## 🏦 Explainable Credit Default Risk Prediction (In Progress)
+## 🏛️ Explainable Credit Default Risk Prediction
 
-Machine Learning project for predicting loan defaults while explaining model decisions.
+**Completed MSc Data Science Project**
+
+Developed a machine-learning solution to predict consumer credit defaults using the Home Credit dataset, with a focus on predictive performance, model evaluation and explainability.
+
+Implemented and compared Logistic Regression, Random Forest and XGBoost, alongside feature engineering, hyperparameter optimisation, classification threshold analysis and stratified five-fold cross-validation. Applied SHAP to generate global and local explanations of model predictions.
+
+Developed an interactive **Streamlit Credit Risk Analytics Dashboard** to explore model performance, default-risk patterns, classification thresholds and explainability results.
 
 ### Technologies
 
 - Python
+- Pandas & NumPy
+- Scikit-learn
 - XGBoost
-- SHAP
-- Pandas
-- Scikit-Learn
+- SHAP (Explainable AI)
+- Streamlit
+- Plotly
+- Matplotlib & Seaborn
+- Joblib
 
 ---
 
