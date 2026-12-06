@@ -1,8 +1,8 @@
 # Hi there 👋 I'm Farhan Qadir
 
-MSc Data Science Student at the University of Greenwich
+MSc Data Science Graduate at the University of Greenwich
 
-Computer Science Graduate
+BSc Computer Science Graduate
 
 Aspiring Data Engineer | Data Scientist | AI Engineer | Software Engineer
 
